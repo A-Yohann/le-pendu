@@ -1,0 +1,80 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7f7f7;
+    text-align: center;
+    padding: 40px;
+    color: #333;
+}
+
+#mot {
+    font-size: 36px;
+    letter-spacing: 10px;
+    margin-bottom: 20px;
+}
+
+#erreurs {
+    font-weight: bold;
+    color: #e74c3c;
+}
+
+#message {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 20px;
+}
+
+#message:empty {
+    display: none;
+}
+
+#gagne {
+    color: #27ae60;
+}
+
+#perdu {
+    color: #c0392b;
+}
+
+#clavier {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+#clavier button {
+    padding: 10px 14px;
+    font-size: 16px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#clavier button:hover:not(:disabled) {
+    background-color: #2980b9;
+}
+
+#clavier button:disabled {
+    background-color: #bdc3c7;
+    cursor: default;
+}
+
+button#nouvelle {
+    margin-top: 30px;
+    padding: 12px 20px;
+    font-size: 18px;
+    background-color: #2ecc71;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button#nouvelle:hover {
+    background-color: #27ae60;
+}
